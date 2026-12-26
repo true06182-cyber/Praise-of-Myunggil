@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080808" />
+    <meta name="description" content="명길 찬양 — 메탈 기타리스트 명길의 음악과 철학을 기리는 공식 아카이브." />
+    <title>PRAISE OF MYUNG-GIL</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 이동</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#hero" aria-label="PRAISE OF MYUNG-GIL 홈">
+        <span class="brand-mark">MG</span>
+        <span class="brand-name">MYUNG-GIL</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
+        <a href="#hero" class="nav-link active">HOME</a>
+        <a href="#guitars" class="nav-link">GUITARS</a>
+        <a href="#philosophy" class="nav-link">PHILOSOPHY</a>
+        <a href="#treasury" class="nav-link">TREASURY</a>
+        <a href="#quotes" class="nav-link">QUOTES</a>
+        <a href="#final" class="nav-link">FINAL WORD</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="hero" aria-labelledby="heroTitle">
+        <div class="hero-smoke smoke-one"></div>
+        <div class="hero-smoke smoke-two"></div>
+        <div class="hero-lines" aria-hidden="true"></div>
+        <div class="hero-emblem" aria-hidden="true">
+          <span>MG</span>
+        </div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">THE LEGEND · THE GUITARIST · THE METAL</p>
+          <h1 id="heroTitle">MYUNG-GIL</h1>
+          <p class="hero-kicker">ALL HAIL MYUNG-GIL</p>
+          <p class="hero-subtitle">메탈은 압도적으로 멋있어야 한다.</p>
+          <a class="hero-cta" href="#guitars"><span>ENTER THE ARCHIVE</span></a>
+        </div>
+        <a class="scroll-cue" href="#guitars" aria-label="기타 컬렉션으로 이동">
+          <span>SCROLL</span><i></i>
+        </a>
+      </section>
+
+      <section class="section guitars-section" id="guitars" aria-labelledby="guitarsTitle">
+        <div class="section-heading reveal">
+          <p class="section-index">SECTION 02 / ARSENAL</p>
+          <h2 id="guitarsTitle">THE GUITAR <em>COLLECTION</em></h2>
+        </div>
+        <div class="guitar-grid" id="guitarGrid"></div>
+        <blockquote class="manifesto reveal">
+          <span class="quote-mark">“</span>
+          전시할 기타가 아니라 <strong>연주할 기타</strong>를 산다.
+        </blockquote>
+      </section>
+
+      <section class="section philosophy-section" id="philosophy" aria-labelledby="philosophyTitle">
+        <div class="section-heading reveal">
+          <p class="section-index">SECTION 03 / CODEX</p>
+          <h2 id="philosophyTitle">THE <em>PHILOSOPHY</em></h2>
+        </div>
+        <div class="philosophy-layout">
+          <article class="philosophy-panel reveal">
+            <p class="panel-label">MUSIC / 01</p>
+            <blockquote>“가장 중요한 것은 메탈이 압도적으로 멋있어야 한다는 것이다.”</blockquote>
+            <ul class="philosophy-list">
+              <li>개성과 독창성을 중요하게 생각한다.</li>
+              <li>기술보다 곡의 분위기와 정체성을 중시한다.</li>
+              <li>흉내 내기보다 자신만의 음악을 만든다.</li>
+              <li>어중간한 멋보다 압도적인 연출을 추구한다.</li>
+            </ul>
+          </article>
+          <article class="philosophy-panel reveal">
+            <p class="panel-label">CONSUMPTION / 02</p>
+            <blockquote>“불필요한 곳에 돈을 쓸 바에 깁슨을 사겠다.”</blockquote>
+            <ul class="philosophy-list">
+              <li>불필요한 소비를 지양한다.</li>
+              <li>가치 있다고 판단한 대상에 투자한다.</li>
+              <li>충동적인 결제 유도에 굴복하지 않는다.</li>
+              <li>현명한 소비의 최종 목적지는 Gibson이다.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="core-quote reveal">
+          <span>CORE PRINCIPLE</span>
+          <p>애매하게 멋지면 안 된다.<br /><strong>압도적으로 멋져야 한다.</strong></p>
+        </div>
+      </section>
+
+      <section class="section treasury-section" id="treasury" aria-labelledby="treasuryTitle">
+        <div class="section-heading reveal">
+          <p class="section-index">SECTION 04 / CHRONICLE</p>
+          <h2 id="treasuryTitle">THE <em>TREASURY</em></h2>
+        </div>
+        <div class="treasury-grid" id="treasuryGrid"></div>
+      </section>
+
+      <section class="section quotes-section" id="quotes" aria-labelledby="quotesTitle">
+        <div class="section-heading reveal">
+          <p class="section-index">SECTION 05 / ARCHIVE</p>
+          <h2 id="quotesTitle">MYUNG-GIL <em>QUOTES</em></h2>
+        </div>
+        <div class="quote-controls reveal" aria-label="명언 카테고리 필터">
+          <button type="button" class="filter-button active" data-category="all">ALL</button>
+          <button type="button" class="filter-button" data-category="consumption">CONSUMPTION</button>
+          <button type="button" class="filter-button" data-category="music">MUSIC</button>
+          <button type="button" class="filter-button" data-category="cooking">COOKING</button>
+          <button type="button" class="filter-button" data-category="fighting">FIGHTING</button>
+          <button type="button" class="filter-button" data-category="language">LANGUAGE</button>
+        </div>
+        <div class="quote-stage reveal">
+          <div class="quote-current" id="quoteCurrent" aria-live="polite"></div>
+          <button class="reveal-button" id="revealQuote" type="button">
+            <span>명길의 계시를 받는다</span>
+            <i aria-hidden="true">↗</i>
+          </button>
+        </div>
+        <div class="quote-grid" id="quoteGrid"></div>
+      </section>
+
+      <section class="section player-section" aria-label="명길 메탈 플레이어">
+        <div class="metal-player reveal" id="metalPlayer">
+          <div class="player-art" id="playerArt" aria-hidden="true">
+            <span>MG</span>
+          </div>
+          <div class="player-main">
+            <p class="player-label">MYUNG-GIL METAL PLAYER</p>
+            <div class="track-copy">
+              <h3 id="trackTitle">THE LEGENDARY TRACKS</h3>
+              <p id="trackArtist">NO AUDIO REGISTERED</p>
+            </div>
+            <div class="progress-row">
+              <span id="elapsedTime">00:00</span>
+              <input id="progress" type="range" min="0" max="100" value="0" aria-label="재생 위치" disabled />
+              <span id="durationTime">00:00</span>
+            </div>
+          </div>
+          <div class="player-controls">
+            <button id="prevTrack" type="button" aria-label="이전 곡">‹</button>
+            <button id="playTrack" type="button" class="play-button" aria-label="재생">▶</button>
+            <button id="nextTrack" type="button" aria-label="다음 곡">›</button>
+            <label class="volume-control">
+              <span aria-hidden="true">VOL</span>
+              <input id="volume" type="range" min="0" max="1" step="0.05" value="0.8" aria-label="볼륨" />
+            </label>
+          </div>
+          <audio id="audio" preload="metadata"></audio>
+        </div>
+      </section>
+
+      <section class="final-section" id="final" aria-labelledby="finalTitle">
+        <div class="final-rays" aria-hidden="true"></div>
+        <div class="final-content reveal">
+          <p class="section-index">THE FINAL WORD</p>
+          <h2 id="finalTitle">THERE IS NO SUBSTITUTE<br />FOR <em>MYUNG-GIL.</em></h2>
+          <p>역사는 수많은 이름을 기억한다.<br />그러나 모든 이름이 전설이 되는 것은 아니다.</p>
+          <div class="final-sigil" aria-hidden="true">MG</div>
+          <strong>ALL HAIL MYUNG-GIL.</strong>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <span class="footer-mark">MG</span>
+        <p>PRAISE OF MYUNG-GIL</p>
+      </div>
+      <div class="footer-date">
+        <span>ARCHIVE DATE</span>
+        <strong id="archiveDate">2026.12.26</strong>
+      </div>
+      <div class="visitor-counter" id="visitorCounter">
+        <span>ARCHIVE VISITORS</span>
+        <strong id="visitorStatus">EXTERNAL COUNTER NOT CONNECTED</strong>
+      </div>
+    </footer>
+
+    <noscript>이 페이지의 일부 기능은 JavaScript를 필요로 합니다.</noscript>
+    <script src="js/data.js"></script>
+    <script src="js/quotes.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

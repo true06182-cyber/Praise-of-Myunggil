@@ -1,0 +1,102 @@
+@media (max-width: 1000px) {
+  :root { --header-height: 68px; }
+  .main-nav { gap: 16px; }
+  .nav-link { font-size: 9px; }
+  .brand-name { display: none; }
+  .treasury-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .quote-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .metal-player { grid-template-columns: 120px 1fr auto; }
+  .player-art { height: 120px; }
+}
+
+@media (max-width: 760px) {
+  :root { --header-height: 62px; }
+  .site-header { padding: 0 18px; }
+  .site-header.scrolled { height: 62px; }
+  .brand-mark { width: 34px; height: 34px; line-height: 34px; }
+  .menu-toggle {
+    display: flex; width: 42px; height: 42px; flex-direction: column;
+    align-items: center; justify-content: center; gap: 5px;
+    border: 0; background: transparent; cursor: pointer;
+  }
+  .menu-toggle span { width: 22px; height: 1px; background: var(--white); transition: transform .25s, opacity .25s; }
+  .menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+  .main-nav {
+    position: fixed; left: 0; right: 0; top: 62px; height: calc(100svh - 62px);
+    display: flex; flex-direction: column; align-items: stretch; gap: 0;
+    padding: 30px 24px; background: rgba(8,8,8,.98);
+    visibility: hidden; transform: translateX(100%);
+    transition: transform .28s ease, visibility 0s linear .28s;
+  }
+  .main-nav.open {
+    visibility: visible; transform: translateX(0);
+    transition: transform .28s ease, visibility 0s linear 0s;
+  }
+  .nav-link { height: 64px; border-bottom: 1px solid #242424; font-size: 12px; }
+  .nav-link::after { bottom: 0; }
+
+  .hero { min-height: 720px; }
+  .hero-content { padding-top: 80px; }
+  .hero h1 { font-size: clamp(44px, 16vw, 72px); letter-spacing: -.06em; }
+  .eyebrow { letter-spacing: .2em; line-height: 1.8; }
+  .hero-kicker { letter-spacing: .12em; }
+  .hero-emblem { width: 78vw; }
+  .hero-cta { margin-top: 28px; }
+
+  .section { padding: 82px 18px; }
+  .section-heading { margin-bottom: 38px; }
+  .section-heading h2 { font-size: clamp(34px,10vw,48px); }
+  .guitar-grid, .philosophy-layout, .treasury-grid, .quote-grid {
+    grid-template-columns: 1fr;
+  }
+  .guitar-card { min-height: 400px; }
+  .guitar-visual { height: 260px; }
+  .guitar-info { padding: 20px; }
+  .manifesto { margin-top: 55px; }
+  .philosophy-panel { min-height: 0; padding: 38px 24px; }
+  .core-quote { min-height: 270px; }
+  .core-quote p { font-size: clamp(28px,9vw,44px); }
+  .treasury-card { min-height: 250px; }
+  .quote-controls { margin: -20px auto 25px; }
+  .filter-button { padding: 8px 9px; }
+  .quote-stage { min-height: 330px; }
+  .quote-current { min-height: 260px; padding: 38px 22px; }
+  .quote-current blockquote { font-size: clamp(22px,7vw,34px); }
+  .quote-grid { margin-top: 48px; }
+  .quote-card { min-height: 190px; }
+
+  .player-section { padding: 30px 18px 70px; }
+  .metal-player {
+    grid-template-columns: 92px 1fr; gap: 14px; padding: 8px;
+  }
+  .player-art { height: 92px; }
+  .player-art span { width: 58px; height: 58px; font-size: 34px; }
+  .track-copy h3 { font-size: 17px; }
+  .progress-row { grid-template-columns: 36px 1fr 36px; }
+  .player-controls {
+    grid-column: 1 / -1; grid-template-columns: repeat(3,44px) 1fr;
+    justify-content: center; padding: 8px 4px 4px;
+  }
+  .volume-control { grid-column: 4; grid-row: 1; margin: 0 0 0 12px; }
+
+  .final-section { min-height: 650px; }
+  .final-content h2 { font-size: clamp(34px,10vw,50px); }
+  .final-sigil { width: 84px; height: 84px; margin-top: 38px; }
+  .site-footer { grid-template-columns: 1fr 1fr; gap: 30px; }
+  .visitor-counter { grid-column: 1 / -1; align-items: flex-start !important; text-align: left; }
+}
+
+@media (max-width: 420px) {
+  .hero { min-height: 680px; }
+  .hero-kicker { font-size: 15px; }
+  .guitar-status { grid-row: 2; grid-column: 1; justify-self: start; }
+  .guitar-info h3 { grid-column: 1 / -1; }
+  .guitar-info .target { grid-column: 1 / -1; grid-row: 3; }
+  .guitar-info p { margin-top: 25px; }
+  .player-label { display: none; }
+  .track-copy p { margin-bottom: 8px; }
+  .site-footer { grid-template-columns: 1fr; }
+  .footer-date { align-items: flex-start !important; }
+}
